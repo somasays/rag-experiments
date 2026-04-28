@@ -46,3 +46,8 @@ Thumbs.db
 CLAUDE.md
 .claude/
 docs/
+
+# Override global gitignore for project context
+!.claude/
+!CLAUDE.md
+.claude/settings.local.json
