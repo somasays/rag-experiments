@@ -39,4 +39,6 @@ export OPENAI_API_KEY=sk-...
 
 ## License
 
-MIT
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+
+Only Somasundaram Sekar's original experiment source code in chunking/ and run.sh is the Work covered by MITNC-1.0 in `LICENSE`. All data, datasets, excerpts, prompts from other sources, benchmarks, experiment outputs, chunking/results/, chunking.zip and chunking_results.zip are excluded. No third-party material, including Natural Questions and HotpotQA material, is relicensed. All excluded material retains its existing terms.
